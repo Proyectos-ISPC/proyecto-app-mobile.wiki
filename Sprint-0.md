@@ -1,1 +1,14 @@
-Sprint 0
+### Kick off 🏁
+
+_14/08/2023_
+
+Se realiza el **primer encuentro del equipo**, en el mismo tuvimos un espacio para conocernos, cada miembro compartió sus experiencias previas en sus grupos de trabajo y proyectos. Se discutieron los enfoques positivos y los desafíos encontrados en esas situaciones. Luego de ésta etapa el grupo acordó establecer nuevas formas de trabajo para asegurarse de que el proyecto fuera exitoso. Algunos puntos clave que se acordaron incluyen:
+- **Comunicación constante:** Se acordó mantener una comunicación abierta y regular a través de canales como Whatsapp y Discord, mediante este último se realizarán las dailys donde cada uno podrá comentar el estado de las tareas que esté realizando y discutir cualquier bloqueo o impedimento que esté experimentando.
+- **Reuniones de refinamiento antes de la planificación:** El equipo acordó realizar reuniones de refinamiento previas a las sesiones de planificación. Estas reuniones permitirán discutir y aclarar los elementos del backlog del producto, descomponer las historias de usuario en tareas más pequeñas y abordar cualquier pregunta o duda que pueda surgir. El objetivo es garantizar que la planificación se realice de la manera más efectiva y precisa posible.
+- **Plazos y entregas parciales:** Se acordó establecer plazos realistas y realizar entregas parciales periódicas para evaluar el progreso y realizar ajustes según sea necesario.
+
+Se acordó entre todos avanzar con el **proyecto "Librería"** del cual participaron 2 integrantes del equipo actual.
+
+También se acordó realizar un documento compartido en el que todos podamos comenzar a escribir Historias de usuario para luego poder plasmarla en el tablero Kanban que crearemos en GitHub.
+
+Definimos la manera en la que vamos a trabajar en Git mediante ramas dev, master y features.
