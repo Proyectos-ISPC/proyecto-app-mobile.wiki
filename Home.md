@@ -1,1 +1,1 @@
-Welcome to the proyecto-app-mobile wiki!
+- [Sprint 0 (Reuniones)](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Sprint-0)
