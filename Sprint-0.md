@@ -12,3 +12,10 @@ Se acordó entre todos avanzar con el **proyecto "Librería"** del cual particip
 También se acordó realizar un documento compartido en el que todos podamos comenzar a escribir Historias de usuario para luego poder plasmarla en el tablero Kanban que crearemos en GitHub.
 
 Definimos la manera en la que vamos a trabajar en Git mediante ramas dev, master y features.
+
+### Refinamiento ✍🏻
+
+_25/08/2023_
+
+Este encuentro comenzó con una revisión de los objetivos que el equipo cree que tiene que desarrollar para el próximo sprint. Se discutieron las funcionalidades y características específicas que planeamos abordar durante este período. Esta discusión permitió a todos los miembros tener una comprensión clara de las metas y prioridades.
+Intentamos comenzar a desmenuzar las tareas que consideramos que pueden ser necesarias para que se pueda ir construyendo el backlog con las historias de usuario correspondientes lo que nos va a permitir llegar a la planning de la mejor manera posible.
