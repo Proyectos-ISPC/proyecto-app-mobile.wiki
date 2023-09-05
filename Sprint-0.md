@@ -33,10 +33,10 @@ El equipo también reafirmó los objetivos del sprint actual y la importancia de
 
 _01/09/2023_
 
-Durante esta reunión, el equipo se reunió para compartir las tareas que cada miembro está realizando y discutir cualquier bloqueo o impedimento que estén experimentando. Cada miembro tuvo la oportunidad de compartir brevemente las tareas en las que están trabajando actualmente, lo que permitió a todos tener una visión general de los avances y la distribución del trabajo.
+Durante esta reunión, el equipo se reunió para **compartir las tareas que cada miembro está realizando** y discutir cualquier **bloqueo o impedimento** que estén experimentando. Cada miembro tuvo la oportunidad de compartir brevemente las tareas en las que están trabajando actualmente, lo que permitió a todos tener una visión general de los avances y la distribución del trabajo.
 
 ### Review 📽️
 
 _04/09/2023_
 
-Se comenzó la revisión con una **revisión del incremento** del producto desarrollado durante el sprint. Se verificó si cada historia de usuario seleccionada para el sprint **cumplía con sus criterios** de aceptación. La ceremonia resultó muy beneficiosa porque nos brindó la oportunidad de examinar detenidamente nuestro progreso y determinar los próximos pasos necesarios para alcanzar el objetivo que como equipo nos hemos propuesto.
+Se comenzó la revisión con una **revisión del incremento** del producto desarrollado durante el sprint. Se verificó si cada historia de usuario seleccionada para el sprint **cumplía con sus criterios** de aceptación. La ceremonia resultó muy beneficiosa porque nos brindó la oportunidad de **examinar detenidamente nuestro progreso** y determinar los próximos pasos necesarios para **alcanzar el objetivo** que como equipo nos hemos propuesto.
