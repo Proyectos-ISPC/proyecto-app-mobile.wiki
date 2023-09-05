@@ -28,3 +28,15 @@ La reunión de planificación del sprint comenzó con la **revisión de las hist
 Una vez que se revisaron todas las historias de usuario, el equipo procedió a **estimar el esfuerzo** necesario para completar cada tarea. 
 Luego, se **asignaron las tareas** a los miembros del equipo y se fomentó la colaboración y la comunicación entre los miembros para garantizar que todos estuvieran alineados en cuanto a las tareas que asumían.
 El equipo también reafirmó los objetivos del sprint actual y la importancia de entregar un **incremento de valor** al finalizar el sprint. Se destacó la necesidad de una comunicación continua durante el sprint para mantener a todos informados sobre el progreso y abordar cualquier obstáculo.
+
+### Daily 📅
+
+_01/09/2023_
+
+Durante esta reunión, el equipo se reunió para compartir las tareas que cada miembro está realizando y discutir cualquier bloqueo o impedimento que estén experimentando. Cada miembro tuvo la oportunidad de compartir brevemente las tareas en las que están trabajando actualmente, lo que permitió a todos tener una visión general de los avances y la distribución del trabajo.
+
+### Review 📽️
+
+_04/09/2023_
+
+Se comenzó la revisión con una **revisión del incremento** del producto desarrollado durante el sprint. Se verificó si cada historia de usuario seleccionada para el sprint **cumplía con sus criterios** de aceptación. La ceremonia resultó muy beneficiosa porque nos brindó la oportunidad de examinar detenidamente nuestro progreso y determinar los próximos pasos necesarios para alcanzar el objetivo que como equipo nos hemos propuesto.
