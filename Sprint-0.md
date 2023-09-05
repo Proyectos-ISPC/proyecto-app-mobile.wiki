@@ -19,3 +19,12 @@ _25/08/2023_
 
 Este encuentro comenzó con una **revisión de los objetivos** que el equipo cree que tiene que desarrollar para el sprint. Se discutieron las funcionalidades y características específicas que planeamos abordar durante este período. Esta discusión permitió a todos los miembros tener una **comprensión clara de las metas y prioridades.**
 Intentamos comenzar a desmenuzar las tareas que consideramos que pueden ser necesarias para que se pueda ir construyendo el backlog con las historias de usuario correspondientes lo que **nos va a permitir llegar a la planning de la mejor manera posible.**
+
+### Planning 📅
+
+_29/08/2023_
+
+La reunión de planificación del sprint comenzó con la **revisión de las historias** de usuario que habían sido refinadas y priorizadas en la reunión de refinamiento anterior. Durante esta revisión, el equipo se aseguró de **comprender completamente cada historia** y su impacto en el producto final.
+Una vez que se revisaron todas las historias de usuario, el equipo procedió a **estimar el esfuerzo** necesario para completar cada tarea. 
+Luego, se **asignaron las tareas** a los miembros del equipo y se fomentó la colaboración y la comunicación entre los miembros para garantizar que todos estuvieran alineados en cuanto a las tareas que asumían.
+El equipo también reafirmó los objetivos del sprint actual y la importancia de entregar un **incremento de valor** al finalizar el sprint. Se destacó la necesidad de una comunicación continua durante el sprint para mantener a todos informados sobre el progreso y abordar cualquier obstáculo.
