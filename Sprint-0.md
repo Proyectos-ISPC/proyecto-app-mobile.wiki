@@ -40,3 +40,46 @@ Durante esta reunión, el equipo se reunió para **compartir las tareas que cada
 _04/09/2023_
 
 Se comenzó la revisión con una **revisión del incremento** del producto desarrollado durante el sprint. Se verificó si cada historia de usuario seleccionada para el sprint **cumplía con sus criterios** de aceptación. La ceremonia resultó muy beneficiosa porque nos brindó la oportunidad de **examinar detenidamente nuestro progreso** y determinar los próximos pasos necesarios para **alcanzar el objetivo** que como equipo nos hemos propuesto.
+
+### Retrospectiva 👁️
+
+_05/09/2023_
+
+A continuación encontrarán el **link del tablero** [Link del tablero](https://www.figma.com/file/0UkgkLnovL8ST5utmbMXLP/Retrospectivas?type=whiteboard&node-id=0-1&t=NeJ6iFoVjIRp6FDs-0) 
+
+Durante esta reunión, se discutieron los aspectos que funcionaron bien y aquellos que podríamos mejorar, y se estableció un plan de acción para impulsar el crecimiento y el rendimiento del equipo.
+
+_**Lo que funcionó:**_ ✅
+
+**Plazos para realizar las tareas:** El equipo logró cumplir con los plazos establecidos para la realización de tareas, lo que contribuyó a mantener el ritmo del proyecto.
+
+**Comunicación con los compañeros:** Se destacó la comunicación efectiva entre los miembros del equipo. Todos estuvieron comprometidos en mantener un flujo de información abierto y constructivo.
+
+**Colaboración entre miembros del equipo:** La colaboración fue un punto fuerte, con un equipo que trabajó bien junto, compartiendo ideas y recursos de manera efectiva.
+
+**Organización desde el inicio del proyecto:** La planificación y la definición de objetivos claros desde el principio del proyecto se consideraron un aspecto positivo.
+
+**Compromiso e interés de todos los integrantes:** Se valoró el compromiso y el interés de todos los miembros del equipo en el proyecto, lo que se tradujo en un esfuerzo conjunto.
+
+_**Lo que podemos mejorar:**_ 👊🏻
+
+**Ayuda a los participantes con inconvenientes:** Se reconoció la necesidad de brindar apoyo a los miembros del equipo que puedan enfrentar dificultades técnicas o de aprendizaje.
+
+**Planificación de las reuniones:** Se señaló que la planificación de las reuniones podría mejorarse para asegurarse de que sean productivas y se alcancen los objetivos.
+
+**Enfoque en las tareas del MVP:** Se propuso centrarse más en las tareas esenciales para el Producto Mínimo Viable (MVP) para avanzar de manera eficiente hacia la entrega de un producto funcional.
+
+**Horarios fijos de reunión:** Se sugirió establecer horarios de reunión fijos para evitar la incertidumbre sobre cuándo se llevarán a cabo las reuniones.
+
+_**Plan de Acción:**_ 🏋🏻‍♂️
+
+**Cronograma y reuniones fijas:** Se propuso la creación de un cronograma que detalle los tiempos y fechas para cada tarea y establecer al menos un horario fijo para las reuniones de manera consensuada.
+
+**Mejora de la flexibilidad en las ideas:** Se buscará ser más flexible en la generación y adaptación de ideas para abordar desafíos y oportunidades de manera más efectiva.
+
+**Análisis de tareas y comunicación constante:** Se planificó una revisión más detallada de las tareas a implementar, considerando tiempos de entrega, esfuerzo requerido y su importancia para el MVP. Además, se enfatizará la comunicación constante sobre bloqueos o inconvenientes en las tareas.
+
+**Reuniones de Refinamiento y Dailys:** El equipo se comprometió a realizar más reuniones de refinamiento para desglosar las tareas y asegurarse de que estén bien definidas antes de incluirlas en el sprint. También se llevarán a cabo Dailys meetings para mantener a todos informados sobre el progreso diario, compartir bloqueadores y colaborar de manera efectiva.
+
+
+
