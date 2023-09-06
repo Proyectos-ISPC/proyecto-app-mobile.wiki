@@ -45,7 +45,7 @@ Se comenzó la revisión con una **revisión del incremento** del producto desar
 
 _05/09/2023_
 
-A continuación encontrarán el **link del tablero** [Link del tablero](https://www.figma.com/file/0UkgkLnovL8ST5utmbMXLP/Retrospectivas?type=whiteboard&node-id=0-1&t=NeJ6iFoVjIRp6FDs-0) 
+A continuación encontrarán el **link del tablero** donde realizamos la ceremonia [Link del tablero](https://www.figma.com/file/0UkgkLnovL8ST5utmbMXLP/Retrospectivas?type=whiteboard&node-id=0-1&t=NeJ6iFoVjIRp6FDs-0) 
 
 Durante esta reunión, se discutieron los aspectos que funcionaron bien y aquellos que podríamos mejorar, y se estableció un plan de acción para impulsar el crecimiento y el rendimiento del equipo.
 
