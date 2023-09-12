@@ -13,3 +13,5 @@ Nuestro proyecto consiste en una tienda online de una **librería**, implementad
 - [ieee-830](https://docs.google.com/document/d/1jxFvtLKmL_7Tets6rrHcVh5Jjy829Xst/edit)
 
 - [Sprint 0 (Reuniones)](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Sprint-0)
+
+- [Sprint 1 (Reuniones)](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Sprint-1)
