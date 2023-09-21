@@ -1,4 +1,4 @@
-# Testing 🐞
+# Casos de prueba
 
 Se adjunta link al Docs que contiene los casos de prueba del Sprint 1
 
