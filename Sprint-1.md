@@ -17,3 +17,7 @@ Durante esta reunión, el equipo se reunió para **compartir las tareas que cada
 _01/10/2023_
 
 Se comenzó la revisión con una **revisión del incremento** del producto desarrollado durante el sprint. Se verificó si cada historia de usuario seleccionada para el sprint **cumplía con sus criterios** de aceptación. La ceremonia resultó muy beneficiosa porque nos brindó la oportunidad de **examinar detenidamente nuestro progreso** y determinar los próximos pasos necesarios para **alcanzar el objetivo** que como equipo nos hemos propuesto.
+
+### Video Demo 📼
+
+[Link demo](https://drive.google.com/drive/folders/1GTxLLxYZrFY8br9cKyXh771R--_KXngw) 
