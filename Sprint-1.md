@@ -10,13 +10,13 @@ La Ceremonia de Planificación del Nuevo Sprint fue un **proceso colaborativo** 
 
 _27/09/2023_
 
-Durante esta reunión, el equipo se reunió para **compartir las tareas que cada miembro está realizando** y discutir cualquier **bloqueo o impedimento** que estén experimentando. Cada miembro tuvo la oportunidad de compartir brevemente las tareas en las que están trabajando actualmente, lo que permitió a todos tener una visión general de los avances y la distribución del trabajo.
+En esta reunión nos reunimos para compartir lo que cada uno está haciendo y hablar sobre cualquier problema/bloqueante que esté surgiendo. Cada uno de nosotros tuvo la oportunidad de explicar brevemente las tareas en las que estamos trabajando en este momento, lo que nos ayudó a tener una idea general de cómo va todo y cómo se están repartiendo las responsabilidades.
 
 ### Review 📽️
 
 _01/10/2023_
 
-Se comenzó la revisión con una **revisión del incremento** del producto desarrollado durante el sprint. Se verificó si cada historia de usuario seleccionada para el sprint **cumplía con sus criterios** de aceptación. La ceremonia resultó muy beneficiosa porque nos brindó la oportunidad de **examinar detenidamente nuestro progreso** y determinar los próximos pasos necesarios para **alcanzar el objetivo** que como equipo nos hemos propuesto.
+Empezamos revisando lo que logramos con el producto durante el sprint. Verificamos si cada tarea que escogimos para el sprint cumplió con lo que se esperaba. Esta revisión nos ayudó bastante, ya que nos permitió ver en detalle cómo vamos y decidir qué debemos hacer a continuación para alcanzar la meta que el equipo se ha fijado.
 
 ### Video Demo 📼
 
