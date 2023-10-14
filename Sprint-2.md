@@ -1,0 +1,15 @@
+### Refinamiento ✍🏻
+
+_11/10/2023_
+
+Durante la reunión de refinamiento, nos centramos en verificar los **objetivos esenciales** para el sprint en curso. Este paso es fundamental para garantizar que nuestro **proyecto avance de manera efectiva**. Luego, comenzamos a idear las **historias de usuario y las tareas** específicas necesarias para cumplir con esos requisitos. Esta fase de planificación nos permitió establecer una **hoja de ruta clara y precisa para el sprint**, definiendo quién hará qué y cómo alcanzaremos nuestros objetivos. Además, discutimos los detalles y posibles desafíos relacionados con cada tarea, lo que nos brindó una **visión más completa** de lo que nos espera en el proceso. Esta reunión de refinamiento fue un paso importante en la dirección de asegurar un sprint exitoso y **poder realizar una ceremonia de planificación exitosa**.
+
+### Planning 📅
+
+_13/10/2023_
+
+La ceremonia de planificación del sprint se llevó a cabo con un **enfoque en la claridad y el compromiso**. Iniciamos recordando los **objetivos** que habíamos definido previamente para el sprint, lo que nos permitió tener presente el **propósito general de nuestro trabajo**. Luego, repasamos minuciosamente las historias de usuario que habíamos elaborado durante la reunión de refinamiento. Durante esta revisión, discutimos en detalle lo que se debía lograr en cada historia de usuario, aclarando cualquier duda que surgiera.
+
+Una parte fundamental de la ceremonia fue la **priorización de tareas**, lo que nos ayudó a establecer un orden claro de trabajo y asegurarnos de que estábamos enfocados en lo más importante. Además, durante la planificación, ****tomamos uno de los accionables que se había planteado en la retrospectiva del sprint pasado****, este consistía en **establecer fechas** límites para la finalización de ciertas historias de usuario. Esto nos brindó un marco de tiempo claro y un sentido de urgencia para cumplir con nuestros compromisos.
+
+En resumen, la ceremonia de planificación fue un proceso estructurado y colaborativo que **nos permitió definir nuestro enfoque**, asegurar la **comprensión de nuestras metas** y establecer un **camino claro** para el éxito en el sprint.
