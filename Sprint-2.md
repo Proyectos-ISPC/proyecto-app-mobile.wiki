@@ -20,3 +20,9 @@ _25/10/2023_
 
 Se realizó una daily donde el equipo se reunió para estar al tanto del *progreso del proyecto y abordar posibles bloqueos.* Durante la reunión, cada miembro compartió las tareas en las que estaba trabajando, centrándose en las historias de usuario específicas y en los detalles de las tareas en curso. El Scrum Master compartió la pantalla del tablero Kanban, lo que permitió una *revisión conjunta del estado actual del proyecto* y de las historias y tareas en el tablero.
 Se brindó la oportunidad a cada compañero para mencionar cualquier *bloqueo o problema que estuviera afectando su progreso.* Estos bloqueos se discutieron de manera colaborativa, y se acordó un *plan de acción para resolverlos.* El equipo reafirmó su compromiso de mantener una * comunicación constante* ante cualquier novedad o desafío que surgiera en el proyecto. Esta comunicación efectiva se consideró esencial para abordar problemas de manera proactiva.
+
+### Review 📽️
+
+29/10/2023
+
+Se llevó a cabo la ceremonia Sprint review donde se realizó una revisión del incremento logrado durante el proyecto. Se realizó un video donde mostramos el avance del proyecto. A continuación se deja enlace donde se encuentra el video de la demo realizada.
