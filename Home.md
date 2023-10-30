@@ -20,6 +20,8 @@ Nuestro proyecto consiste en una tienda online de una **librería**, implementad
 
 - [Sprint 2 (Reuniones)](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Sprint-2) 
 
+- [Sprint 2 (Drive donde se encuentra demo, video accesibilidad, zip y testing](https://drive.google.com/drive/folders/1AmAJny2trQhek8IdT38y4lkTq_JI08yu) 
+
 - [Testing](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Testing-%F0%9F%90%9E)
 
 - [Accesibilidad](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Accesibilidad)
