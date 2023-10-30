@@ -25,4 +25,4 @@ Se brindó la oportunidad a cada compañero para mencionar cualquier *bloqueo o 
 
 29/10/2023
 
-Se llevó a cabo la ceremonia Sprint review donde se realizó una revisión del incremento logrado durante el proyecto. Se realizó un video donde mostramos el avance del proyecto. A continuación se deja enlace donde se encuentra el video de la demo realizada.
+Se llevó a cabo la ceremonia Sprint review donde se realizó una revisión del incremento logrado durante el proyecto. Se realizó un video donde mostramos el avance del proyecto. A continuación se deja enlace donde se encuentra el video de la demo realizada - [Video de la demo Sprint 2](https://drive.google.com/drive/folders/1AmAJny2trQhek8IdT38y4lkTq_JI08yu?usp=sharing).
