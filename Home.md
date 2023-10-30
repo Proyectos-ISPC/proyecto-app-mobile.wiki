@@ -22,3 +22,6 @@ Nuestro proyecto consiste en una tienda online de una **librería**, implementad
 
 - [Testing](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Testing-%F0%9F%90%9E)
 
+- [Accesibilidad](https://github.com/Proyectos-ISPC/proyecto-app-mobile/wiki/Accesibilidad)
+
+
