@@ -14,6 +14,8 @@ Una parte fundamental de la ceremonia fue la **priorización de tareas**, lo que
 
 En resumen, la ceremonia de planificación fue un proceso estructurado y colaborativo que **nos permitió definir nuestro enfoque**, asegurar la **comprensión de nuestras metas** y establecer un **camino claro** para el éxito en el sprint.
 
+### Daily 🗣️
+
 _25/10/2023_
 
 Se realizó una daily donde el equipo se reunió para estar al tanto del *progreso del proyecto y abordar posibles bloqueos.* Durante la reunión, cada miembro compartió las tareas en las que estaba trabajando, centrándose en las historias de usuario específicas y en los detalles de las tareas en curso. El Scrum Master compartió la pantalla del tablero Kanban, lo que permitió una *revisión conjunta del estado actual del proyecto* y de las historias y tareas en el tablero.
